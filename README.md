@@ -54,15 +54,24 @@ The scanner works by:
 - IPv4 only
 - Fixed timeout values
 - Basic output format
+- May not detect all open ports due to:
+
+    Firewalls dropping/filtering packets (no response vs explicit rejection)
+    Services bound only to localhost (127.0.0.1) when scanning external IPs
+    Different connection timeout behaviors across systems
+    UDP ports not supported (TCP only)
 
 ## Future Improvements
-
-- [ ] Multi-threading support
+ 
+- [ ] Multi-threading support for faster scanning
 - [ ] Configurable port ranges
 - [ ] Custom timeout settings
 - [ ] Service detection
 - [ ] IPv6 support
 - [ ] JSON/CSV output formats
+- [ ] Stealth scan techniques (SYN scan)
+- [ ] UDP port scanning support
+- [ ] Non-blocking sockets with select/poll for efficiency
 
 ## License
 
