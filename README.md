@@ -56,10 +56,10 @@ The scanner works by:
 - Basic output format
 - May not detect all open ports due to:
 
-    Firewalls dropping/filtering packets (no response vs explicit rejection)
-    Services bound only to localhost (127.0.0.1) when scanning external IPs
-    Different connection timeout behaviors across systems
-    UDP ports not supported (TCP only)
+    - Firewalls dropping/filtering packets (no response vs explicit rejection)
+    - Services bound only to localhost (127.0.0.1) when scanning external IPs
+    - Different connection timeout behaviors across systems
+    - UDP ports not supported (TCP only)
 
 ## Future Improvements
  
